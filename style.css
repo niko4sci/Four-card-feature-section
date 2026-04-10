@@ -1,0 +1,122 @@
+:root {
+  --clr-red: hsl(0, 78%, 62%);
+  --clr-cyan: hsl(180, 62%, 55%);
+  --clr-orange: hsl(34, 97%, 64%);
+  --clr-blue: hsl(212, 86%, 64%);
+  --clr-neutral-dark: hsl(234, 12%, 34%);
+  --clr-neutral-gray: hsl(212, 6%, 44%);
+  --clr-neutral-light: hsl(0, 0%, 98%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  background-color: var(--clr-neutral-light);
+  color: var(--clr-neutral-gray);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 30px;
+}
+
+.container {
+  max-width: 1110px;
+  width: 100%;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.header__title-light {
+  font-weight: 200;
+  font-size: 1.5rem;
+  color: var(--clr-neutral-dark);
+}
+
+.header__title-bold {
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: var(--clr-neutral-dark);
+  margin-bottom: 15px;
+}
+
+.header__desc {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.cards-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px -10px rgba(131, 166, 210, 0.5);
+  border-top: 4px solid;
+  position: relative;
+  overflow: hidden;
+}
+
+.card--cyan { border-top-color: var(--clr-cyan); }
+.card--red { border-top-color: var(--clr-red); }
+.card--orange { border-top-color: var(--clr-orange); }
+.card--blue { border-top-color: var(--clr-blue); }
+
+.card__title {
+  color: var(--clr-neutral-dark);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card__desc {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.card__icon {
+  display: block;
+  margin-left: auto;
+  margin-top: 30px;
+}
+
+@media (min-width: 950px) {
+  .header__title-light, .header__title-bold {
+    font-size: 2.2rem;
+  }
+
+  .cards-grid {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cards-grid__column {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .card {
+    width: 350px;
+    height: 250px;
+  }
+}
+
+.attribution { 
+  font-size: 11px; 
+  text-align: center; 
+  margin-top: 40px; 
+}
